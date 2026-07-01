@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0192/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 根本說一切有部苾芻習學略法
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1905.xml
+    old_id: T45n1905
+hash: sha256:576674440478f540066de093d04e835b15e34fda362abc3ad36c19ff643e88d8

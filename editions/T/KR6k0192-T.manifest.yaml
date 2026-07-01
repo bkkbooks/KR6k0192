@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6k0192/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0192/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 根本說一切有部苾芻習學略法
+  identifiers:
+    krp: KR6k0192
+    cbeta: T45n1905
+    cbeta_old_id: T45n1905
+    authorityid: CA0001151
+    json_key: T1905
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1905.xml
+    old_id: T45n1905
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0192_000-T.yaml, hash: 'sha256:576674440478f540066de093d04e835b15e34fda362abc3ad36c19ff643e88d8'}
+  - {seq: 1, filename: KR6k0192_001-T.yaml, hash: 'sha256:47cc1cabcd80ed0822ac1685ddc8e67213ca382a14666c9200e34c9a31a9691d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0192_000-T.markers.yaml, hash: 'sha256:b300ae7337357a7791bb5b17bc21fed2f31cb07b5ffe67eb1d440e9812e70b4c'}
+  - {seq: 1, role: markers, filename: assets/KR6k0192_001-T.markers.yaml, hash: 'sha256:bfc68f1c4af5cc2a656313ee14f4c5d9f9757315594e9e769393c314b28f8509'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0192_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4048
+  label: 根本說一切有部苾芻習學略法
+  type: juan
+  level: 1
+hash: sha256:8034e0364dbe136e79d8d03fdcd2ad6f4401822ee9b93421670b0be9d289eaac
