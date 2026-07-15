@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0192/v1
 canonical_location: https://kanripo.org/bkk/KR6k0192/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 根本說一切有部苾芻習學略法
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0192_000.yaml, hash: 'sha256:576674440478f540066de093d04e835b15e34fda362abc3ad36c19ff643e88d8'}
-  - {seq: 1, filename: KR6k0192_001.yaml, hash: 'sha256:47cc1cabcd80ed0822ac1685ddc8e67213ca382a14666c9200e34c9a31a9691d'}
+  - {seq: 1, filename: KR6k0192_001.yaml, hash: 'sha256:10b419d9538699fc205bec9e1318619356b337b98c368d14c0c2fc305f9db20e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0192_000.markers.yaml, hash: 'sha256:e038a4a12e17e9f4857b1b991b09be8a357fe7e300ac3aef7e5f85bf42e47869'}
-  - {seq: 1, role: markers, filename: assets/KR6k0192_001.markers.yaml, hash: 'sha256:5c9ade4b44b36945fe30d2a7a652e8162e5c81aae0f816bc42413d3ceb157a3b'}
+  - {seq: 1, role: markers, filename: assets/KR6k0192_001.markers.yaml, hash: 'sha256:918c098bf0af2827c225bbb25c90677c92ba8eca448adb4c7ded16856ab81cfa'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 根本說一切有部苾芻習學略法
   type: juan
   level: 1
-hash: sha256:8efcfd0cea8f47ba16dc2e2253e92d8bb85dc57e48668d9522e7e1bd89a459a5
+hash: sha256:19501a18240e8c8cb79a9fd0d62e6cd676b2867415ba0534cc5d0755fa3b0ef7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
